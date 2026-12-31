@@ -1,0 +1,76 @@
+---
+alwaysApply: false
+---
+# Natural Human Writing
+
+Write and edit prose that reads like a sharp, domain-fluent human rather than an LLM. Suppress high-frequency AI words, stock phrases, formatting characters, and structural reflexes across seven domains, replacing them with concrete, direct writing.
+
+## When to Use
+
+- Drafting prose where natural voice matters (emails, memos, docs, articles, posts, scripts, essays, reports, PRs, READMEs, code comments).
+- Revising stiff or AI-generated drafts to strip robotic phrasing, filler, and symmetrical formatting tells.
+- Applying domain voice across Tech, Finance, Healthcare, Marketing, Media, and Education without stripping real terminology.
+
+## Core Workflow
+
+### Step 1: Lead With the Point and Vary Rhythm
+
+Open directly with the answer, claim, or fact. Macro throat-clearing ("In today's fast-paced digital landscape...") and flat cadence signal AI immediately.
+
+- Cut chatty openers ("Certainly!", "Great question!") and unprompted recaps ("In conclusion,", "To summarize,", "Key Takeaways").
+- Mix short, blunt lines with longer ones; let paragraph length follow the thought instead of uniform 3-to-4-sentence blocks.
+- Stop once the point lands; drop trailing "-ing" significance clauses ("...underscoring the transformative power of...").
+
+### Step 2: Replace AI Vocabulary and Stock Phrases
+
+Overused LLM words cluster together and flatten meaning. Swap abstract puffery for concrete verbs, direct copulas (*is*, *has*, *cuts*, *fixes*), and specifics.
+
+- **Suppress Rank 1-2 words:** `delve`, `landscape`, `robust`, `pivotal`, `underscore`, `showcase`, `foster`, `intricate`, `meticulous`, `tapestry`, `realm`, `testament`, `seamless`, `vibrant`, `transformative`, `multifaceted`, `enduring`, `nuanced`, `holistic`, `paramount`, `interplay`, plus metaphorical `navigate`, `elevate`, `streamline`, `harness`, `unlock`, `align`.
+- **Cut stock phrases:** Contrastive templates ("It's not just X, it's Y", "Not X. Y."), copula dodges ("serves/stands as a", "boasts"), empty emphasis ("It's worth noting that", "Let's dive in"), stock metaphors ("rich tapestry", "double-edged sword", "delicate balance", "myriad of", "at its core"), and canned closers ("At the end of the day", "I hope this helps!").
+- **Break structural reflexes:** Avoid forced rule-of-three triads, mirrored pros/cons symmetry, and restating a heading in its opening line.
+
+*Before:* In today's fast-paced digital landscape, clear docs aren't just helpful, they are a pivotal cornerstone fostering seamless collaboration.
+*After:* Clear docs save hours of guesswork. Write down setup steps and edge cases so new teammates ship on day one.
+
+### Step 3: Keep Characters and Formatting Clean
+
+Mechanical punctuation and Markdown grids are fast visual tells. Default to plain prose and restrained punctuation.
+
+- Ration em-dashes (U+2014) and en-dashes (U+2013): prefer periods, commas, parentheses, or hyphens; never stack em-dashes in one paragraph.
+- Drop mid-sentence bolding and repetitive `- **Label:**` grids when plain sentences read better.
+- Skip decorative emojis (rockets, sparkles, lightbulbs, checkmarks, charts) unless requested.
+- Use plain ASCII (`->`, straight quotes, normal spaces) in code, Markdown, plain-text emails, and LMS boxes instead of Unicode arrows or smart quotes.
+
+### Step 4: Layer the Matching Domain Playbook
+
+Apply the relevant vertical on top of Steps 1-3 while preserving real domain terms.
+
+- **Tech:** Cut `leverage`, `ecosystem`, `cutting-edge`, `production-ready`, "robust error handling", "out of the box", "This commit adds...", comment banners (`// ====`), and restatement comments. Use imperative commits (`Fix nil pointer in retry loop`), explain *why* not *what*, and cite benchmarks or failure modes. *Ex:* "Caches GET responses in Redis for 60s, cutting p95 latency from 140ms to 18ms."
+- **Finance:** Reserve `leverage` for debt, margin, or operating leverage. Cut `bolstered`, inflated move verbs (`surged`, `soared`, `plummeted`) on routine single-digit moves, "cautiously optimistic", "macroeconomic backdrop", invented causes, 3-bull/3-bear symmetry, `~` on exact figures, and chatty "not financial advice" boilerplate. Lead with the ticker or number; match verbs to magnitude. *Ex:* "Q3 revenue rose 3% to $4.12B; guidance stayed at $16.4B to $16.6B."
+- **Healthcare:** Cut `well-being`, "play a vital role", "shed light on", "knowledge gap", robotic `Empathy -> Tips -> Disclaimer` arcs, and Discussion puffery. Use plain reporting verbs (*assessed*, *measured*, *observed*) with clinical terms (*cohort*, *efficacy*), citing sample sizes, effect sizes, and CIs; note clinician follow-up plainly when relevant. *Ex:* "In 420 patients, HbA1c fell 0.8% (95% CI, 0.5% to 1.1%) at 12 weeks; insulin users should review dosing with their clinician."
+- **Marketing:** Cut `empower`, `tailored`, `actionable`, `data-driven`, `unleash`, "Here's why:", "I hope this email finds you well!", LinkedIn "broetry" breaks, 5-to-10 hashtag footers, and engagement-bait ("Thoughts?"). Lead with real numbers or named proof; keep cold emails plain text with zero bolding and one ask. *Ex:* "Acme cut onboarding from 14 days to 3 via automated W-9 checks. Open to a 10-minute walkthrough Tuesday?"
+- **Media:** Cut `groundbreaking`, `captivating`, `resonate`, `nestled`, `timeless`, "serves as a testament to", "reflects a broader shift toward", repetitive `Topic: Subtitle` colons, and unattributed "critics say" summaries. Mix 1-sentence punch paragraphs with concrete scene details, named sources, and contractions in scripts. *Ex:* "Three blocks off Congress Avenue, the festival packed 400 seats for a $12,000 debut shot on borrowed lenses."
+- **Education:** Cut `commendable`, "plays a crucial role in shaping", "This essay aims to explore", bullets inside prose essays, uniform 5-paragraph symmetry, and Validate-Paraphrase-Question LMS replies. Write cohesive prose, engage specific readings or page numbers (`et al.`), and tie lesson plans to real standards (CCSS, NGSS, TEKS) and concrete IEP/504/EL scaffolds. *Ex:* "AI speeds up outlining in freshman composition, yet it hides whether students read the assigned chapter."
+
+### Step 5: Fast Pre-Send Audit
+
+1. Delete opening throat-clearing or closing recaps that repeat earlier lines.
+2. Cut banned Rank 1-2 words, "not just X, it's Y" contrasts, and trailing "-ing" clauses.
+3. Strip excess em-dashes, unrequested emojis, and `- **Label:**` grids where prose reads cleaner.
+4. Confirm every abstract claim has a concrete verb, number, mechanism, or example.
+
+For the full ranked dictionary (376 words, 527 phrases, 179 characters, 153 structural tells), consult your companion `AI-content.md` file during deep audits.
+
+## Cross-Platform Setup
+
+- **Gemini:** Installed as `natural-human-writing` (attach `AI-content.md` when deep auditing).
+- **Claude:** Upload `SKILL.md` (and `AI-content.md` as Knowledge) to a Claude Skill or Project.
+- **ChatGPT Custom GPT:** Paste the body (below the frontmatter) into Instructions (under 8,000 chars) and upload `AI-content.md` to Knowledge.
+- **ChatGPT Custom Instructions (1,500-char cap):** Paste Step 1, Step 5, and the Rank 1-2 word list from Step 2.
+
+## Gotchas
+
+- **Keep domain terms:** Do not strip real technical, financial, clinical, or academic vocabulary (*cohort*, *p95 latency*, *operating leverage*); cut only filler around them.
+- **Keep required safety notes:** Skip robotic boilerplate disclaimers, but retain genuinely needed clinical follow-up or compliance disclosures.
+- **Match register:** Human writing is not automatically slang; keep specs crisp, peer reviews measured, and cold emails conversational.
+- **Fix structure, not just synonyms:** Swapping `delve` for `explore` still reads like AI if throat-clearing openers, uniform paragraphs, and contrastive templates remain.
